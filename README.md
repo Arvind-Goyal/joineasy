@@ -209,4 +209,6 @@ The generated static site is written to `dist/`. Serve it with any static web se
 
 ```bash
 npm run preview
-``*** End Patch
+```
+
+Vercel uses the root `vercel.json` rewrite to serve the SPA entry point for client-side routes such as `/admin` and `/student`. This is required so refreshing or opening those URLs directly does not return a server-side 404.
