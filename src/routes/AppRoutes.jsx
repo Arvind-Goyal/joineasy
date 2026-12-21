@@ -11,7 +11,7 @@ import { useAuth } from "../context/AuthContext";
 import Login from "../pages/Login";
 import StudentDashboard from "../pages/StudentDashboard";
 import StudentAssignments from "../pages/StudentAssignments";
-import AdminDashboard from "../pages/AdminDashBoard";
+import AdminDashboard from "../pages/AdminDashboard";
 import AdminAssignments from "../pages/AdminAssignments";
 import AdminAssignmentReview from "../pages/AdminAssignmentReview";
 import StudentAssignmentDetails from "../pages/StudentAssignmentDetails";
